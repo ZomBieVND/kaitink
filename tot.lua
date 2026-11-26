@@ -1,4 +1,4 @@
-script_key="SbInyLXU1E9uQyVOxNwsL26ddJq5iI1T"
+script_key="KIzdl5hPe1Sb6Yp5p0GdtSYwSR5cs7N3"
 getgenv().SkullHubToTConfig = {
     ["Travel Speed"] = 60,
     ["Set Spawn"] = true,
